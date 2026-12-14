@@ -1,0 +1,15 @@
+@import "tailwindcss";
+@import "@fontsource/k2d/400.css";
+@import "@fontsource/k2d/700.css";
+@theme {
+  --font-sans: "K2D", sans-serif;
+}
+body {
+  background-color: #f9fafb;
+  color: #1f2937;
+}
+body,
+select,
+option {
+  font-family: var(--font-sans);
+}
